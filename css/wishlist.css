@@ -1,0 +1,57 @@
+/* Wishlist Page Styles */
+.wishlist-header {
+  margin-bottom: 2.5rem;
+}
+
+.wishlist-title-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.wishlist-title {
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.wishlist-count-badge {
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 0.25rem 0.75rem;
+  background-color: rgba(99, 102, 241, 0.1);
+  color: var(--primary);
+  border-radius: 9999px;
+}
+
+/* Wishlist Card Custom Actions */
+.wishlist-card-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.wishlist-card-actions .btn {
+  width: 100%;
+  padding: 0.55rem 1rem;
+  font-size: 0.85rem;
+  border-radius: var(--radius-sm);
+}
+
+.wishlist-card-actions .btn-primary {
+  background-color: var(--primary);
+  color: var(--white);
+}
+
+.wishlist-card-actions .btn-outline {
+  border-color: var(--border);
+  color: var(--text-muted);
+}
+
+.wishlist-card-actions .btn-outline:hover {
+  border-color: #ef4444;
+  color: #ef4444;
+  background-color: rgba(239, 68, 68, 0.05);
+}
